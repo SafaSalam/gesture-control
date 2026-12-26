@@ -6,7 +6,7 @@ Built with Python, OpenCV, MediaPipe, Qt and the OpenAI API.
 
 ## Set up
 
-You need Python 3.10 or newer and a webcam.
+You need Python 3.10 or newer and a webcam. Macs need an Apple chip (M1 or later), because MediaPipe no longer supports Intel Macs.
 
 ```bash
 git clone https://github.com/SafaSalam/gesture-control.git

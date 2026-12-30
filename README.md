@@ -1,5 +1,11 @@
 # Gesture Control
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?logo=mediapipe&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991)
+
 Control YouTube, draw over the video, and ask GPT about what is on screen, using only your hand and a webcam.
 
 Built with Python, OpenCV, MediaPipe, Qt and the OpenAI API.

@@ -1,5 +1,11 @@
 # Gesture Control
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?logo=mediapipe&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991)
+
 Control YouTube, draw over the video, and ask GPT about what is on screen, using only your hand and a webcam.
 
 Built with Python, OpenCV, MediaPipe, Qt and the OpenAI API.
@@ -80,6 +86,19 @@ Webcam pictures are processed on your computer and never saved or sent. The rock
 - **Linux:** use an X11 session. Wayland blocks key presses and screenshots from apps like this one.
 - **Gestures are missed:** face a light, keep your whole hand in view, and stay within about a metre.
 - **YouTube does not react:** click the video once so its window has focus.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Webcam] --> B[MediaPipe finds the hand]
+    B --> C[Which gesture is it?]
+    C --> D{Held long enough?}
+    D -- Control mode --> E[Key press to YouTube]
+    D -- Draw mode --> F[Drawing over the video]
+    D -- Rock sign --> G[Screenshot to OpenAI]
+    G --> H[Answer on screen]
+```
 
 ## Develop
 

@@ -87,6 +87,19 @@ Webcam pictures are processed on your computer and never saved or sent. The rock
 - **Gestures are missed:** face a light, keep your whole hand in view, and stay within about a metre.
 - **YouTube does not react:** click the video once so its window has focus.
 
+## How it works
+
+```mermaid
+flowchart LR
+    A[Webcam] --> B[MediaPipe finds the hand]
+    B --> C[Which gesture is it?]
+    C --> D{Held long enough?}
+    D -- Control mode --> E[Key press to YouTube]
+    D -- Draw mode --> F[Drawing over the video]
+    D -- Rock sign --> G[Screenshot to OpenAI]
+    G --> H[Answer on screen]
+```
+
 ## Develop
 
 ```bash
